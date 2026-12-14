@@ -1,0 +1,8 @@
+timestamp,route_name,distance_km,duration_minutes,traffic_delay_minutes,status,route_id,origin,destination,hour,day_of_week,is_weekend,temperature,humidity,weather_condition,rain_1h,wind_speed
+2026-12-14 10:39:56,ORR,14.9,43.8,4.3,success,1,Marathahalli,Silk Board,10,Monday,0,26.6,60,Clouds,0,2.1
+2026-12-14 10:39:56,Whitefield-Koramangala,16.93,60.5,12.0,success,2,Whitefield,Koramangala,10,Monday,0,26.6,60,Clouds,0,2.1
+2026-12-14 10:39:56,BTM-ECity,12.37,18.4,0.0,success,3,BTM Layout,Electronic City,10,Monday,0,26.6,60,Clouds,0,2.1
+2026-12-14 10:39:56,Hebbal-Bellandur,25.79,68.8,4.5,success,4,Hebbal,Bellandur,10,Monday,0,26.6,60,Clouds,0,2.1
+2026-12-14 10:39:56,Airport-MG Road,35.85,64.1,2.1,success,5,Kempegowda Airport,MG Road,10,Monday,0,26.6,60,Clouds,0,2.1
+2026-12-14 10:39:56,Indiranagar-Brigade,4.44,17.6,1.6,success,6,Indiranagar,Brigade Road,10,Monday,0,26.6,60,Clouds,0,2.1
+2026-12-14 10:39:56,Yeshwanthpur-Jayanagar,19.09,41.6,0.0,success,7,Yeshwanthpur,Jayanagar,10,Monday,0,26.6,60,Clouds,0,2.1
