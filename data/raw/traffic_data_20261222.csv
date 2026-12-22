@@ -13,3 +13,10 @@ timestamp,route_name,distance_km,duration_minutes,traffic_delay_minutes,status,r
 2026-12-22 07:10:49,Airport-MG Road,35.34,46.6,0.0,success,5,Kempegowda Airport,MG Road,7,Tuesday,0,17.0,93,Mist,0,1.5
 2026-12-22 07:10:49,Indiranagar-Brigade,4.26,11.6,0.0,success,6,Indiranagar,Brigade Road,7,Tuesday,0,17.0,93,Mist,0,1.5
 2026-12-22 07:10:49,Yeshwanthpur-Jayanagar,18.98,33.8,0.0,success,7,Yeshwanthpur,Jayanagar,7,Tuesday,0,17.0,93,Mist,0,1.5
+2026-12-22 14:47:13,ORR,14.53,33.7,0.0,success,1,Marathahalli,Silk Board,14,Tuesday,0,28.5,34,Clouds,0,4.1
+2026-12-22 14:47:13,Whitefield-Koramangala,16.93,46.1,0.0,success,2,Whitefield,Koramangala,14,Tuesday,0,28.5,34,Clouds,0,4.1
+2026-12-22 14:47:13,BTM-ECity,12.37,17.2,0.0,success,3,BTM Layout,Electronic City,14,Tuesday,0,28.5,34,Clouds,0,4.1
+2026-12-22 14:47:13,Hebbal-Bellandur,25.77,59.9,0.0,success,4,Hebbal,Bellandur,14,Tuesday,0,28.5,34,Clouds,0,4.1
+2026-12-22 14:47:13,Airport-MG Road,35.34,51.7,0.0,success,5,Kempegowda Airport,MG Road,14,Tuesday,0,28.5,34,Clouds,0,4.1
+2026-12-22 14:47:13,Indiranagar-Brigade,4.26,15.8,0.0,success,6,Indiranagar,Brigade Road,14,Tuesday,0,28.5,34,Clouds,0,4.1
+2026-12-22 14:47:13,Yeshwanthpur-Jayanagar,18.98,37.2,0.0,success,7,Yeshwanthpur,Jayanagar,14,Tuesday,0,28.5,34,Clouds,0,4.1
