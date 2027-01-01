@@ -1,0 +1,8 @@
+timestamp,route_name,distance_km,duration_minutes,traffic_delay_minutes,status,route_id,origin,destination,hour,day_of_week,is_weekend,temperature,humidity,weather_condition,rain_1h,wind_speed
+2027-01-02 01:41:39,ORR,14.53,25.6,0.0,success,1,Marathahalli,Silk Board,1,Saturday,1,18.1,75,Clear,0,3.1
+2027-01-02 01:41:39,Whitefield-Koramangala,16.93,27.0,0.0,success,2,Whitefield,Koramangala,1,Saturday,1,18.1,75,Clear,0,3.1
+2027-01-02 01:41:39,BTM-ECity,12.37,15.4,0.0,success,3,BTM Layout,Electronic City,1,Saturday,1,18.1,75,Clear,0,3.1
+2027-01-02 01:41:39,Hebbal-Bellandur,23.98,39.1,0.0,success,4,Hebbal,Bellandur,1,Saturday,1,18.1,75,Clear,0,3.1
+2027-01-02 01:41:39,Airport-MG Road,35.34,39.6,0.0,success,5,Kempegowda Airport,MG Road,1,Saturday,1,18.1,75,Clear,0,3.1
+2027-01-02 01:41:39,Indiranagar-Brigade,4.26,9.7,0.0,success,6,Indiranagar,Brigade Road,1,Saturday,1,18.1,75,Clear,0,3.1
+2027-01-02 01:41:39,Yeshwanthpur-Jayanagar,18.98,27.2,0.0,success,7,Yeshwanthpur,Jayanagar,1,Saturday,1,18.1,75,Clear,0,3.1
